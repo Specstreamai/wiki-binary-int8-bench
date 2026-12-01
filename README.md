@@ -20,6 +20,12 @@ python3 bench.py --n 1000000 --dim 1024 --cand 3000 --k 10 --queries 20
 
 Set `--n` to match available RAM (1,000,000 vectors = 128 MB binary + 1 GB int8; 10,000,000 vectors = 1.28 GB binary + 10 GB int8).
 
+## More from SpecStream
+
+- Live benchmark results: [specstream.ai/benchmarks](https://specstream.ai/benchmarks)
+- Index of 15 public web search and extraction benchmarks: [awesome-web-search-benchmarks](https://github.com/Specstreamai/awesome-web-search-benchmarks)
+- Live web search API, $1 per 1,000 fast searches: [specstream.ai/search-api](https://specstream.ai/search-api)
+
 ## License
 
 MIT
