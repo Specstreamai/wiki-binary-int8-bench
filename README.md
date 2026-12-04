@@ -26,6 +26,16 @@ Set `--n` to match available RAM (1,000,000 vectors = 128 MB binary + 1 GB int8;
 - Index of 15 public web search and extraction benchmarks: [awesome-web-search-benchmarks](https://github.com/Specstreamai/awesome-web-search-benchmarks)
 - Live web search API, $1 per 1,000 fast searches: [specstream.ai/search-api](https://specstream.ai/search-api)
 
+## Related data and plans
+
+* Side by side: [SerpApi alternative](https://specstream.ai/alternatives/serpapi), [Exa alternative](https://specstream.ai/alternatives/exa), [Tavily alternative](https://specstream.ai/alternatives/tavily), [Firecrawl alternative](https://specstream.ai/alternatives/firecrawl)
+* Open samples with DOIs: [SpecStream tools](https://zenodo.org/records/23904369) and [Open Web Authority 100K](https://zenodo.org/records/24798026)
+* API reference, quickstarts and the MCP server: [specstream.ai/docs](https://specstream.ai/docs)
+* Every request ready to run in Postman: [SpecStream API collection](https://www.postman.com/specstream-9463290/specstream/collection/b1o0cmn/specstream-api)
+* Ready datasets searched in plain words: [dataset finder](https://specstream.ai/tools/dataset-finder)
+* Current offers: [specstream.ai/deals](https://specstream.ai/deals)
+* Monthly plans: Starter $49, Growth $199 and Scale $499, each fee paid back as API credit; Enterprise from $2,500 a month. Every new account starts with $2 of credit, no card: [specstream.ai/pricing](https://specstream.ai/pricing)
+
 ## License
 
 MIT
